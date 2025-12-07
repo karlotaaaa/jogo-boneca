@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura — Menina que joga bola</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+    <h1>Aventura da Menina Jogando Bola</h1>
+
+    <div class="card">
+        <canvas id="gameCanvas" width="900" height="500"></canvas>
+    </div>
+
+    <div class="hud">
+        <div class="instructions">
+            <strong>Instruções</strong>
+            <ul>
+                <li>Setas ← → : mover</li>
+                <li>Tecla ↑ : pular</li>
+            </ul>
+        </div>
+
+        <div class="controls">
+            <button class="btn" onclick="resetGame()">Reiniciar</button>
+            <span id="score">Pontuação: 0</span>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

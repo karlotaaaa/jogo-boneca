@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    background: #0b1220;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.wrap {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: #132037;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+#gameCanvas {
+    width: 100%;
+    border-radius: 12px;
+    background: linear-gradient(#8bd3ff 0%, #aedff9 30%, #7dd3b6 31%, #2e9f63 100%);
+}
+
+.hud {
+    margin-top: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    padding: 8px 15px;
+    background: transparent;
+    border: 1px solid #ccc;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
